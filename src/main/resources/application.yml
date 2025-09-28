@@ -1,0 +1,19 @@
+spring:
+  application:
+    name: "reactiveSecurity"
+  thymeleaf:
+    suffix: .ftlh
+
+  r2dbc:
+    password: ${POSTGRES_PASSWORD}
+    url: ${POSTGRES_URL}
+    username: ${POSTGRES_USERNAME}
+  flyway:
+    password: ${POSTGRES_PASSWORD}
+    url: ${FLYWAY_URL}
+    user: ${POSTGRES_USERNAME}
+
+
+jwt:
+  secret: ${JWT_SECRET}
+  expiration: ${JWT_EXPIRATION}
